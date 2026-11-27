@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090914">
+<meta name="description" content="SNAPSHOT — the 15-second daily brain rush. Solve quick mystery challenges before time runs out.">
+<title>SNAPSHOT — Think fast. Answer faster.</title>
+<style>
+:root{color-scheme:dark;--bg:#090914;--panel:#121222;--panel2:#19192d;--line:#292942;--muted:#a4a4bd;--text:#f6f4ff;--purple:#9272ff;--cyan:#55d9ed;--green:#49d5a0;--red:#ff788c}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#29204d 0,transparent 48%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+button,input{font:inherit}button{cursor:pointer}.wrap{width:min(1080px,calc(100% - 36px));margin:auto}.top{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}.brand{font-weight:950;letter-spacing:-1.5px;font-size:25px}.brand span{color:var(--purple)}.tag{font-size:11px;letter-spacing:2px;color:var(--muted);font-weight:800}.pill{border:1px solid var(--line);border-radius:99px;padding:9px 13px;color:var(--muted);font-size:12px}
+.hero{text-align:center;padding:64px 0 32px}.eyebrow{color:var(--cyan);font-weight:850;letter-spacing:3px;font-size:11px}.hero h1{font-size:clamp(42px,8vw,76px);line-height:.98;letter-spacing:-4px;margin:18px 0}.hero h1 em{font-style:normal;color:var(--purple)}.hero p{max-width:550px;margin:0 auto;color:var(--muted);line-height:1.7;font-size:16px}.btn{border:0;border-radius:13px;padding:15px 24px;font-weight:900;letter-spacing:.3px;transition:transform .15s,filter .15s}.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}.primary{background:linear-gradient(110deg,#7655ed,#9a6eff);color:white;box-shadow:0 10px 35px #7655ed45}.secondary{background:var(--panel2);border:1px solid var(--line);color:var(--text)}.hero .btn{margin-top:27px;min-width:210px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:25px 0 40px}.feature{background:#ffffff06;border:1px solid #ffffff12;border-radius:15px;padding:17px;text-align:center}.feature b{display:block;font-size:14px;margin:7px 0 3px}.feature small{color:var(--muted)}.game{display:none;max-width:720px;margin:25px auto 60px}.game.active{display:block}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}.stat,.gamebox,.adslot{background:var(--panel);border:1px solid var(--line);border-radius:17px}.stat{text-align:center;padding:13px}.stat small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.5px;font-weight:800}.stat strong{display:block;font-size:24px;margin-top:4px}.gamebox{padding:clamp(18px,4vw,30px)}.gamehead{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.gamehead small{color:var(--muted);letter-spacing:1.5px;font-weight:850}.timer{font-size:27px;font-weight:950;font-variant-numeric:tabular-nums}.timer.danger{color:var(--red)}.track{height:8px;background:#28283d;border-radius:20px;overflow:hidden;margin-bottom:25px}.track div{height:100%;width:100%;background:linear-gradient(90deg,var(--cyan),var(--purple));transition:width .2s linear}.prompt-label{font-size:11px;letter-spacing:2px;color:var(--cyan);font-weight:900}.question{font-size:clamp(21px,4vw,30px);line-height:1.3;font-weight:850;margin:12px 0 22px}.clues{display:grid;gap:9px;margin-bottom:20px}.clue{background:var(--panel2);border:1px solid var(--line);border-radius:11px;padding:12px 14px;color:#dedbed;animation:rise .2s ease}.clue b{color:var(--purple);font-size:11px;letter-spacing:1px;display:block;margin-bottom:4px}.answerrow{display:flex;gap:9px}.answerrow input{flex:1;min-width:0;background:#0c0c19;border:1px solid #393957;border-radius:12px;padding:14px;color:white;outline:none}.answerrow input:focus{border-color:var(--purple);box-shadow:0 0 0 3px #9272ff22}.answerrow button{white-space:nowrap}.feedback{min-height:25px;text-align:center;color:var(--muted);font-size:13px;margin-top:13px}.adslot{max-width:720px;margin:20px auto;padding:15px;text-align:center;border-style:dashed;color:var(--muted);font-size:11px;letter-spacing:1.5px}.adslot span{display:block;letter-spacing:0;margin-top:5px;font-size:12px}.end{text-align:center;padding:25px 5px}.end .emoji{font-size:48px}.end h2{font-size:30px;margin:10px 0}.finalscore{font-size:46px;font-weight:950;color:var(--purple);margin:8px}.hidden{display:none!important}.foot{border-top:1px solid #ffffff12;padding:25px 0 35px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot a{color:var(--muted)}@keyframes rise{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:600px){.hero{padding-top:45px}.hero h1{letter-spacing:-2.5px}.features{gap:7px}.feature{padding:12px 7px}.feature small{font-size:10px}.answerrow{flex-direction:column}.answerrow button{width:100%}.top{height:65px}}
+</style>
+</head>
+<body>
+<header class="wrap top"><div><div class="brand">SNAP<span>SHOT</span></div><div class="tag">THE 30-SECOND BRAIN RUSH</div></div><div class="pill">⚡ 10 ROUNDS · 30 SECONDS</div></header>
+<main class="wrap">
+<section class="hero" id="home">
+<div class="eyebrow">A LITTLE PRESSURE. A LOT OF FUN.</div>
+<h1>THINK FAST.<br><em>ANSWER FASTER.</em></h1>
+<p>Ten mystery challenges. Three clues. Fifteen seconds on the clock. Trust your instincts, build your streak and see how high you can score.</p>
+<button class="btn primary" id="playBtn">PLAY NOW&nbsp; →</button>
+<div class="features"><div class="feature"><div>⏱️</div><b>Beat the clock</b><small>Every second matters</small></div><div class="feature"><div>🧠</div><b>Crack the clues</b><small>Think outside the box</small></div><div class="feature"><div>🔥</div><b>Build a streak</b><small>Keep your momentum</small></div></div>
+</section>
+<section class="game" id="game" aria-live="polite">
+<div class="stats"><div class="stat"><small>SCORE</small><strong id="score">0</strong></div><div class="stat"><small>ROUND</small><strong id="round">1/10</strong></div><div class="stat"><small>STREAK</small><strong id="streak">0 🔥</strong></div></div>
+<div class="gamebox">
+<div class="gamehead"><small id="status">MYSTERY 01</small><div class="timer" id="timer">30s</div></div><div class="track"><div id="timebar"></div></div>
+<div id="questionArea"><div class="prompt-label">WHAT AM I?</div><div class="question" id="question"></div><div class="clues" id="clues"></div>
+<form class="answerrow" id="answerForm"><input id="answer" placeholder="Type your answer…" autocomplete="off" aria-label="Your answer"><button class="btn primary" id="lockBtn" type="button">LOCK IN ANSWER ↗</button></form><div class="feedback" id="feedback">Clue 2 arrives with 20 seconds left. Clue 3 arrives with 10 seconds left.</div></div>
+<div class="end hidden" id="end"><div class="emoji" id="endEmoji">🏆</div><h2 id="endTitle">Challenge complete!</h2><div class="finalscore" id="finalScore">0</div><p id="endMessage" style="color:var(--muted)">Can you beat your best?</p><button class="btn primary" id="againBtn">PLAY AGAIN ↻</button> <button class="btn secondary" id="homeBtn">HOME</button></div>
+</div></section>
+<div class="adslot" aria-label="Advertisement placement">ADVERTISEMENT <span>Ad space — connect an approved ad network when your site is published.</span></div>
+</main>
+<footer class="wrap foot"><span>© 2026 SNAPSHOT. A quick-thinking game.</span><span>Play fair. Think fast. Have fun.</span></footer>
+<script>
+(()=>{
+const $=id=>document.getElementById(id);
+const bank=[
+{q:"I have cities but no houses, forests but no trees, and rivers but no water. What am I?",a:["map"],c:["You can fold me up.","I help you find your way.","I show places from above."]},
+{q:"I get wetter the more I dry. What am I?",a:["towel"],c:["You probably use me after a shower.","I absorb water.","I hang in your bathroom."]},
+{q:"I have a neck but no head. What am I?",a:["bottle"],c:["You can fill me with liquid.","I often have a cap.","You drink from me."]},
+{q:"The more you take, the more you leave behind. What am I?",a:["footsteps","footprints","steps"],c:["You make me when you move.","I can be seen in sand.","I come from your feet."]},
+{q:"I can travel around the world while staying in one corner. What am I?",a:["stamp"],c:["I am small.","I go on an envelope.","I help a letter travel."]},
+{q:"What has many keys but cannot open a single lock?",a:["piano","keyboard"],c:["You can play music with me.","I have black and white parts.","My keys make notes."]},
+{q:"I have one eye but cannot see. What am I?",a:["needle"],c:["I am used for sewing.","I am thin and sharp.","Thread passes through my eye."]},
+{q:"What goes up but never comes down?",a:["age","your age"],c:["It changes every birthday.","It is measured in years.","You get more of it as you grow older."]},
+{q:"I have hands but cannot clap. What am I?",a:["clock","watch"],c:["I help you stay on schedule.","I can hang on a wall.","My hands show the time."]},
+{q:"What has a head and a tail but no body?",a:["coin"],c:["I am often found in your pocket.","You can flip me.","I have two sides: heads and tails."]},
+{q:"I speak without a mouth and hear without ears. What am I?",a:["echo"],c:["You find me in mountains.","I repeat what you say.","Your voice bounces back to you."]},
+{q:"What has words but never speaks?",a:["book"],c:["You can read me.","I have pages.","Stories live inside me."]},
+{q:"I have branches but no fruit, trunk or leaves. What am I?",a:["bank"],c:["I deal with money.","I can give you a loan.","My branches are places you visit."]},
+{q:"What can fill a room but takes up no space?",a:["light","sunlight"],c:["You need me to see in the dark.","I can come from a bulb.","I travel through a room."]},
+{q:"What has a ring but no finger?",a:["telephone","phone"],c:["You might carry me in your pocket.","I can connect two people.","I ring when someone calls."]},
+{q:"I have teeth but cannot eat. What am I?",a:["comb"],c:["I help you get ready.","I am often found in a bathroom.","I help untangle your hair."]},
+{q:"What breaks without being held?",a:["promise"],c:["It involves trust.","You make one to someone.","You can keep me or break me."]},
+{q:"What has a bottom at the top?",a:["leg"],c:["It is part of your body.","You use me to walk.","Your foot is at my bottom."]}
+];
+let deck=[],idx=0,score=0,streak=0,time=30,shown=0,locked=false,tickId=null,best=0;
+try{best=+(localStorage.getItem("snapshotBest")||0)}catch(e){}
+function shuffle(a){return [...a].sort(()=>Math.random()-.5)}
+function norm(s){return s.toLowerCase().trim().replace(/^(the|a|an)\s+/,"").replace(/[^a-z0-9 ]/g,"").replace(/\s+/g," ")}
+function showClue(){
+ if(shown>=3)return;
+ const d=document.createElement("div");d.className="clue";
+ const b=document.createElement("b");b.textContent="CLUE "+(shown+1);
+ const t=document.createElement("div");t.textContent=deck[idx].c[shown];
+ d.append(b,t);$("clues").append(d);shown++;
+}
+function updateStats(){
+ $("score").textContent=score.toLocaleString();
+ $("round").textContent=(idx+1)+"/10";
+ $("streak").textContent=streak+" 🔥";
+}
+function render(){
+ locked=false;time=30;shown=0;updateStats();
+ $("status").textContent="MYSTERY "+String(idx+1).padStart(2,"0");
+ $("timer").textContent="30s";$("timer").classList.remove("danger");
+ $("timebar").style.width="100%";$("question").textContent=deck[idx].q;
+ $("clues").replaceChildren();$("answer").value="";$("answer").disabled=false;
+ $("lockBtn").disabled=false;$("feedback").textContent="Clue 2 arrives with 20 seconds left. Clue 3 arrives with 10 seconds left.";
+ $("questionArea").classList.remove("hidden");$("end").classList.add("hidden");
+ showClue();$("answer").focus();clearInterval(tickId);tickId=setInterval(tick,1000);
+}
+function tick(){
+ if(locked)return;
+ time--;
+ if(time===20&&shown<2)showClue();
+ if(time===10&&shown<3)showClue();
+ $("timer").textContent=time+"s";
+ $("timer").classList.toggle("danger",time<=7);
+ $("timebar").style.width=(time/30*100)+"%";
+ if(time<=0)finish(false);
+}
+function finish(correct){
+ if(locked)return;
+ locked=true;clearInterval(tickId);
+ $("answer").disabled=true;$("lockBtn").disabled=true;
+ if(correct){
+  const earned=30+Math.round(time*2)+(shown===1?20:shown===2?10:0)+Math.min(streak,5)*5;
+  score+=earned;streak++;
+  $("feedback").textContent="✓ CORRECT! +"+earned+" POINTS";
+  $("feedback").style.color="var(--green)";
+ }else{
+  streak=0;
+  $("feedback").textContent=(time===0?"TIME'S UP!":"NOT QUITE!")+" The answer was: "+deck[idx].a[0];
+  $("feedback").style.color="var(--red)";
+ }
+ updateStats();
+ setTimeout(()=>{idx++;if(idx===10)endGame();else render()},1800);
+}
+function submitAnswer(){
+ if(locked)return;
+ const guess=norm($("answer").value);
+ if(!guess){
+  $("feedback").textContent="Type your answer before locking it in.";
+  $("feedback").style.color="var(--red)";
+  $("answer").focus();return;
+ }
+ finish(deck[idx].a.some(a=>norm(a)===guess));
+}
+function endGame(){
+ clearInterval(tickId);$("status").textContent="GAME COMPLETE";
+ $("timer").textContent="DONE";$("timebar").style.width="0";
+ $("questionArea").classList.add("hidden");$("end").classList.remove("hidden");
+ $("finalScore").textContent=score.toLocaleString()+" PTS";
+ $("endEmoji").textContent=score>=750?"🏆":score>=450?"🔥":"🎯";
+ $("endTitle").textContent=score>=750?"Genius level!":score>=450?"Nice work!":"Keep practising!";
+ $("endMessage").textContent="You finished all 10 rounds. Play again and try to beat your personal best.";
+ if(score>best){best=score;try{localStorage.setItem("snapshotBest",best)}catch(e){}}
+}
+function start(){
+ deck=shuffle(bank).slice(0,10);idx=0;score=0;streak=0;
+ $("home").style.display="none";$("game").classList.add("active");
+ render();window.scrollTo({top:0,behavior:"smooth"});
+}
+function home(){
+ clearInterval(tickId);$("game").classList.remove("active");
+ $("home").style.display="block";window.scrollTo({top:0,behavior:"smooth"});
+}
+$("playBtn").addEventListener("click",start);
+$("againBtn").addEventListener("click",start);
+$("homeBtn").addEventListener("click",home);
+$("lockBtn").addEventListener("click",submitAnswer);
+$("answer").addEventListener("keydown",e=>{
+ if(e.key==="Enter"){e.preventDefault();submitAnswer();}
+});
+$("answerForm").addEventListener("submit",e=>{e.preventDefault();submitAnswer();});
+})();
+</script>
+</body></html>
